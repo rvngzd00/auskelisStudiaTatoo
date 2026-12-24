@@ -1,4 +1,0 @@
-# CMS design — not implemented
-Frontend: React/Vite, local JS business and art data, JSON translations; section/hash navigation avoids extra router. CSS custom properties. No paid API.
-Next.js JavaScript admin/API future: authenticated editor, tables or collections for Business, Artist, Artwork, Service, Translation, Consultation, AssetPermission. Read-only public content endpoint returns approved published records; adapter normalizes into current business and art shapes. Private consultation endpoint requires consent, input validation, rate limiting, storage retention, and authorized email/CRM integration. Never send data from demo.
-Production migration: owner-managed domain, HTTPS, noindex removed only on explicit approval; localized routes/hreflang, truthful LocalBusiness JSON-LD, sitemap, consent/privacy, backup, approved assets. CMS priced separately.

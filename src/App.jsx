@@ -78,7 +78,7 @@ export default class App extends React.Component {
     document.title = (this.state.lab ? "Tattoo Lab · " : "") + this.t("meta");
     document
       .querySelector("meta[name=description]")
-      ?.setAttribute("content", this.t("demo") + ". " + this.t("heroCopy"));
+      ?.setAttribute("content", this.t("heroCopy"));
     try {
       localStorage.setItem("auseklis-lang", this.state.lang);
     } catch {}
@@ -286,7 +286,7 @@ export default class App extends React.Component {
         </main>
         <footer>
           <div className="footer-brand">Auseklis Studija</div>
-          <p>{t("footer")}</p>
+          <strong className="site-signature">CRAFTED BY RVNGZD®</strong>
           <a href="#home" aria-label={t("home")}>
             ↑
           </a>

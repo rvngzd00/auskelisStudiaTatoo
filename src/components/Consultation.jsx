@@ -176,7 +176,7 @@ export function Consultation({
               {t("directions")} ↗
             </a>
             <a href={business.instagram} target="_blank" rel="noreferrer">
-              @studija.auseklis ↗ <small>{t("unconfirmed")}</small>
+              @studija.auseklis ↗
             </a>
             <a href={business.gift} target="_blank" rel="noreferrer">
               {t("gift")} ↗

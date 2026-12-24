@@ -134,7 +134,6 @@ export function Opening({ app, link }) {
             </>,
             "pin",
           )}
-          <span className="concept">{t("photoLabel")}</span>
           <div className="slides">
             <span aria-live="polite">0{slide + 1}</span>
             <i style={{ "--progress": ((slide + 1) * 100) / 3 + "%" }} />

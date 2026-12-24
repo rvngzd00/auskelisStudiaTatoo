@@ -99,7 +99,6 @@ export function Photo({ t, photo, setPhoto, crop }) {
           </button>
         ))}
       </div>
-      <p className="fine">{t("conceptPhoto")}</p>
     </>
   );
 }

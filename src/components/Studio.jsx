@@ -35,9 +35,7 @@ export function Studio({ t, onStyle }) {
             loading="lazy"
           />
         )}
-        <figcaption>
-          {style === "cover" ? t("artNote") : t("conceptPhoto")}
-        </figcaption>
+
       </figure>
       <div className="styles">
         {["line", "realism", "cover"].map((k) => (

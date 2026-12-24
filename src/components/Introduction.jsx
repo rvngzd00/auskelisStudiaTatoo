@@ -84,7 +84,6 @@ export function Introduction({ t, design, choose, enter, link, leave }) {
                 {i === 1 && (
                   <span aria-live="polite">
                     {t(design)}
-                    <small>{t("photoLabel")}</small>
                   </span>
                 )}
                 <button

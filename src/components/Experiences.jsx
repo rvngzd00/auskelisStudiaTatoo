@@ -237,7 +237,6 @@ export function Comparison({ t, value, set, design }) {
         />
       </div>
       <div className="compare-note">
-        <span>{t("conceptPhoto")}</span>
         <output>{value}%</output>
       </div>
     </section>

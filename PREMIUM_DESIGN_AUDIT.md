@@ -1,9 +1,0 @@
-# Baseline review • 18 December
-The seven [before captures](qa/premium/before/) show the default Latvian page at 1440, 1280, 1024, 768, 390, 375 and 320 CSS pixels. The consultation capture is at 1440.
-
-- At 1440 the forest header, sage buttons and parchment sheets give the whole page a botanical theme. The fuzzy join, extra branch and 623px square collage crop compete with the tattoo. The same small square is asked to cover several proportions.
-- At 1280 and 1024, Times and Arial, compressed heading spacing, mixed language links and the contact outline leave little separation between wayfinding and primary action. At 768 the image edge is especially close to the headline. The small pointer movement reinforces the decorative seam.
-- At 390, 375 and 320, a large flat green field pushes the photograph to the bottom. The floating illustration has no anchor in the composition. The menu hides the most important product, which has no dedicated address.
-- Inspection of all eight WebP sources and the previous manifest found only 623px crops. The tools and leaf studies cannot fill the large studio column cleanly. The same arm appears in comparison and preview. No approved client or artist photos are supplied.
-- The contact block goes directly from a heading into default-looking boxes, a blank selection and a dense dark address box. Other sections repeat the left index and text stack with abrupt color changes. Existing controls do real work, but the constrained two-photo overlay has no upload, sketch, multi-layer editing or file export. No dead booking control was found. There is no service behind the form.
-- Preserve the eight-ray identity, six drawings, zoom, comparison, style selection, original form validation and language storage. Give the Lab a live entrance and its own workspace. Keep private concept disclosures.

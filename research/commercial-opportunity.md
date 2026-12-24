@@ -1,2 +1,0 @@
-# Opportunity
-The strongest sale is a demo that turns a vague tattoo idea into a structured consultation. Auseklis is listed near competitors in Old Riga and uses external channels; ownership and actual booking workflow require confirmation. Offer a fixed-scope independent site that reduces repetitive messages, improves multilingual discovery and separates gift vouchers from appointments. No revenue forecast or ranking promise.
