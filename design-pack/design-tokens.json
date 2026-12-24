@@ -1,0 +1,24 @@
+{
+  "color": {
+    "ink": "#1d211e",
+    "dark": "#17231e",
+    "paper": "#f4eee2",
+    "cream": "#e2d9c8",
+    "accent": "#c6d2aa",
+    "olive": "#78866c",
+    "line": "#c6bdad"
+  },
+  "type": {
+    "display": "Times New Roman, Georgia, serif",
+    "body": "Arial, Helvetica, sans-serif"
+  },
+  "sectionPadding": "clamp(64px, 6.1vw, 110px)",
+  "horizontalPadding": "clamp(20px, 6.2vw, 150px)",
+  "motion": "200–350ms, reduced-motion override",
+  "breakpoints": [
+    380,
+    730,
+    940,
+    1100
+  ]
+}

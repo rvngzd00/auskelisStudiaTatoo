@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -25 50 50">
+  <g fill="#c6d2aa">
+    <path id="ray" d="M0-25 3-7 0-2-3-7ZM-1-8 0-5 0-19Z" fill-rule="evenodd"/>
+    <use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(135)"/>
+    <use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(225)"/><use href="#ray" transform="rotate(270)"/><use href="#ray" transform="rotate(315)"/>
+    <path d="M-5-12-1-1-12-5-6-6ZM5-12 1-1 12-5 6-6ZM-5 12-1 1-12 5-6 6ZM5 12 1 1 12 5 6 6Z"/>
+  </g>
+</svg>

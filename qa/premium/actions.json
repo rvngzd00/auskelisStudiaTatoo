@@ -1,0 +1,75 @@
+{
+  "url": "http://127.0.0.1:4187/",
+  "matrix": [],
+  "errors": [],
+  "accessibility": [],
+  "actions": [
+    "Slide transition and reduced motion",
+    {
+      "width": 1440,
+      "lang": "lv",
+      "captures": [
+        "mouse:reveal-input"
+      ],
+      "links": [
+        "tel:+37120225072",
+        "https://www.google.com/maps/search/?api=1&query=Riharda%20V%C4%81gnera%20iela%208%2C%20R%C4%ABga%2C%20LV-1050",
+        "https://instagram.com/studija.auseklis",
+        "https://www.davanuserviss.lv/davana/tetovesanas-studijas-auseklis-davanu-karte/"
+      ],
+      "formRequests": [],
+      "checks": "Tab, mobile Escape where applicable, filters, dialog focus loop/zoom/Escape/backdrop/return, selection, 5 ranges, reset, 6 matched layers, bounded drag, wrist, reveal, handoff, styles, links, validation, summary, clipboard, edit, remove, reload"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "captures": [
+        "touch:",
+        "touch:",
+        "touch:reveal-input"
+      ],
+      "links": [
+        "tel:+37120225072",
+        "https://www.google.com/maps/search/?api=1&query=Riharda%20V%C4%81gnera%20iela%208%2C%20R%C4%ABga%2C%20LV-1050",
+        "https://instagram.com/studija.auseklis",
+        "https://www.davanuserviss.lv/davana/tetovesanas-studijas-auseklis-davanu-karte/"
+      ],
+      "formRequests": [],
+      "checks": "Tab, mobile Escape where applicable, filters, dialog focus loop/zoom/Escape/backdrop/return, selection, 5 ranges, reset, 6 matched layers, bounded drag, wrist, reveal, handoff, styles, links, validation, summary, clipboard, edit, remove, reload"
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "captures": [
+        "touch:",
+        "touch:",
+        "touch:reveal-input"
+      ],
+      "links": [
+        "tel:+37120225072",
+        "https://www.google.com/maps/search/?api=1&query=Riharda%20V%C4%81gnera%20iela%208%2C%20R%C4%ABga%2C%20LV-1050",
+        "https://instagram.com/studija.auseklis",
+        "https://www.davanuserviss.lv/davana/tetovesanas-studijas-auseklis-davanu-karte/"
+      ],
+      "formRequests": [],
+      "checks": "Tab, mobile Escape where applicable, filters, dialog focus loop/zoom/Escape/backdrop/return, selection, 5 ranges, reset, 6 matched layers, bounded drag, wrist, reveal, handoff, styles, links, validation, summary, clipboard, edit, remove, reload"
+    }
+  ],
+  "performance": [
+    {
+      "width": 1440,
+      "lcp": 76,
+      "cls": 0.0008721442914630486,
+      "bytes": 694665,
+      "resources": 19
+    },
+    {
+      "width": 390,
+      "lcp": 92,
+      "cls": 0,
+      "bytes": 731027,
+      "resources": 20
+    }
+  ],
+  "chromium": "160.0.8195.19"
+}

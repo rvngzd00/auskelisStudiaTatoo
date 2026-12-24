@@ -1,0 +1,2 @@
+# Repository instructions
+Keep this existing React/Vite JavaScript project. Read BASE_IMPLEMENTATION_STATUS, research facts, manifest and acceptance criteria. No fake facts, reviews, prices, portfolios or bookings. No external images, TypeScript, Tailwind, generic UI kits or needless dependencies. Maintain all three locales and meaningful interactions. Keep demo noindex and local-only data. Run actual install/build and browser QA; document what really passed. Ask owner for approved assets before production.

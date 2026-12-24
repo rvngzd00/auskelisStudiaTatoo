@@ -1,0 +1,66 @@
+[
+  {
+    "viewport": 320,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 360,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 375,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 390,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 414,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 480,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 768,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 820,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 1024,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 1280,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 1440,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "viewport": 1920,
+    "overflow": false,
+    "brokenImages": 0
+  },
+  {
+    "interaction_checks": "EN/RU switching (persistence untested), gallery filter, modal/Escape, choose design, size range, comparison range, form validation and local summary passed",
+    "pageErrors": []
+  }
+]

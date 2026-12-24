@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" color="#171611"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="128" r="39"/><path d="M128 13L145 87L209 47L169 111L243 128L169 145L209 209L145 169L128 243L111 169L47 209L87 145L13 128L87 111L47 47L111 87Z"/><circle cx="128" cy="128" r="8" fill="currentColor"/><!-- detail -->
+<circle cx="128" cy="128" r="72" stroke-dasharray=".1 5" stroke-width="2"/><circle cx="128" cy="128" r="28" stroke-width="1.2"/><g id="rays">
+<path d="M128 13L128 89L145 87Z" fill="currentColor" stroke="none"/>
+<path d="M150 76L166 36M158 76L165 58M145 69L153 51" stroke-width="1.45"/>
+<circle cx="170" cy="27" r="2" fill="currentColor"/>
+</g><use href="#rays" transform="rotate(45 128 128)"/><use href="#rays" transform="rotate(90 128 128)"/><use href="#rays" transform="rotate(135 128 128)"/><use href="#rays" transform="rotate(180 128 128)"/><use href="#rays" transform="rotate(225 128 128)"/><use href="#rays" transform="rotate(270 128 128)"/><use href="#rays" transform="rotate(315 128 128)"/>
+</g></svg>

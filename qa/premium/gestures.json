@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "size": 38,
+    "angle": 56,
+    "exif": "900x1200",
+    "validSVG": true,
+    "fileValidation": true,
+    "largeExport": "4032x3024",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "size": 49,
+    "angle": 56,
+    "zoom": "205%",
+    "exif": "900x1200",
+    "validSVG": true,
+    "fileValidation": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "filename": "public/assets/concepts/hero.webp",
+    "source": "AI-generated in this conversation; a_four_panel_collage_quad_layout_2x2_with_a_mood.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/arm.webp",
+    "source": "AI-generated in this conversation; a_four_panel_collage_quad_layout_2x2_with_a_mood.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/tools.webp",
+    "source": "AI-generated in this conversation; a_four_panel_collage_quad_layout_2x2_with_a_mood.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/botanical.webp",
+    "source": "AI-generated in this conversation; a_four_panel_collage_quad_layout_2x2_with_a_mood.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/process.webp",
+    "source": "AI-generated in this conversation; a_moody_warm_toned_tattoo_studio_collage_in_a_2x2.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/arm-alt.webp",
+    "source": "AI-generated in this conversation; a_moody_warm_toned_tattoo_studio_collage_in_a_2x2.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/sketch.webp",
+    "source": "AI-generated in this conversation; a_moody_warm_toned_tattoo_studio_collage_in_a_2x2.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/leaf.webp",
+    "source": "AI-generated in this conversation; a_moody_warm_toned_tattoo_studio_collage_in_a_2x2.png",
+    "category": "generated concept",
+    "rights": "not verified studio photography; review before commercial publication",
+    "dimensions": [
+      623,
+      623
+    ],
+    "format": "WebP",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/botanical.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/orbit.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/moth.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/sun.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/wave.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/flash-art/thorn.svg",
+    "source": "Existing original vector illustration, refined with hand-coded line and fill details on 2026-12-17",
+    "category": "concept only",
+    "rights": "original demo illustration; not an artist portfolio",
+    "dimensions": [
+      256,
+      256
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/star.svg",
+    "source": "Original SVG · Proposed eight-ray mark and favicon",
+    "category": "concept only",
+    "rights": "Private demo graphic pending approval",
+    "dimensions": [
+      50,
+      50
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/sprig.svg",
+    "source": "Original SVG · Botanical engraving for the hero",
+    "category": "concept only",
+    "rights": "Private demo graphic pending approval",
+    "dimensions": [
+      300,
+      440
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/grain.svg",
+    "source": "Original SVG · Procedural paper grain",
+    "category": "concept only",
+    "rights": "Private demo graphic pending approval",
+    "dimensions": [
+      170,
+      170
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/ink-edge.svg",
+    "source": "Original SVG · Wide photo mask",
+    "category": "concept only",
+    "rights": "Private demo graphic pending approval",
+    "dimensions": [
+      800,
+      800
+    ],
+    "format": "SVG",
+    "optimized": true
+  },
+  {
+    "filename": "public/assets/concepts/ink-mobile.svg",
+    "source": "Original SVG · Stacked photo mask",
+    "category": "concept only",
+    "rights": "Private demo graphic pending approval",
+    "dimensions": [
+      600,
+      500
+    ],
+    "format": "SVG",
+    "optimized": true
+  }
+]

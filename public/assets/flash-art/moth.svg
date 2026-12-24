@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" color="#171611"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M128 115Q93 32 30 39Q8 91 45 131Q6 161 51 203Q99 205 128 140Q157 205 205 203Q250 161 211 131Q248 91 226 39Q163 32 128 115Z"/><path d="M128 115L128 185M120 111Q91 62 71 50M136 111Q165 62 185 50M43 69Q103 76 113 124Q77 97 45 131M213 69Q153 76 143 124Q179 97 211 131M50 153Q97 145 112 139M206 153Q159 145 144 139M119 110Q103 79 90 76M137 110Q153 79 166 76"/><ellipse cx="128" cy="124" rx="10" ry="32" fill="currentColor"/><!-- detail -->
+<g id="wing">
+ <path stroke-width="1.35" d="M33 44Q31 75 37 88T50 126M38 47Q55 61 74 64M46 57Q42 102 64 115M74 82Q62 92 76 108M51 137Q38 167 57 196M56 138Q44 173 70 189M110 149Q80 193 57 194M108 143Q82 157 55 162M107 154Q91 189 73 195M38 142Q23 169 44 185M95 170L87 184M84 178L75 188M75 182L66 191M52 76Q50 104 66 108M44 70Q39 92 54 116"/>
+ <path fill="currentColor" stroke="none" d="M30 39Q69 51 98 88Q60 57 44 65ZM45 131Q90 93 114 130Q89 116 45 131ZM52 198Q87 196 119 141Q105 185 66 200Z"/>
+ <circle cx="62" cy="92" r="6"/><circle cx="62" cy="92" r="1.8" fill="currentColor"/><circle cx="62" cy="171" r="5" fill="currentColor"/>
+ <path stroke-width="1.4" d="M125 101Q110 46 92 42Q104 41 117 61M121 117L110 107M119 133L105 139M118 146L109 157"/>
+</g><use href="#wing" transform="translate(256 0) scale(-1 1)"/>
+<path d="M122 126H134M122 132H134M123 138H133" stroke="#f4eee2" stroke-width="1"/>
+<path d="M128 46V78M120 59H136M128 199V219M119 208H137" stroke-width="1.2"/><circle cx="128" cy="34" r="2"/>
+</g></svg>
